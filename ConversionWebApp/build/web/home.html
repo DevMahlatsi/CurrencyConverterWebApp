@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>ZAR | USD Converter</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div style="padding: 10px;display: flex; border: black solid 1px ; flex-direction: column; align-items: center">
+            <h1 style="text-align: center">
+                Currency Converter Web App
+            </h1>
+            <form style="font-size: 16px" action="ConvertServelet.do" method="post">
+                <label for="amount"> Enter amount: </label>
+                <br/>
+                <br/>
+                <input type="text" id="amount" name="amount"/>
+                <br/>
+                <br/>
+                <br/>
+                
+                <label for="toCurrency">Convert:</label>
+                <br/>
+                <br/>
+                <select id="toCurrency" name="toCurrency">
+                    <option value="dollar">To Dollar ($)</option>
+                    <option value="rand">To Rands (R)</option>
+                </select>
+                <br/>
+                <br/>
+                <br/>
+                <input style="padding: 20px; border: none; justify-self: center; display: inline-block ;color: white;background-color: lightgreen; text-align: center" type="submit" value="Convert"/>
+                <br/>
+                <br/>
+                <br/>
+                <input type="text" value="0"/>
+            </form>
+        </div>
+        
+    </body>
+</html>
